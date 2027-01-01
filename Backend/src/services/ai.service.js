@@ -254,9 +254,4 @@ ${rawHtml}
     }
 }
 
-    return {
-        html: printOptimizedHtml
-    }
-}
-
 module.exports = { generateInterviewReport, generateResumePdf }
